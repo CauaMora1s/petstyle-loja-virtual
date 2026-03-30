@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pet&Style — Moda e Conforto para Pets</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+  </head>
+  <body class="bg-white text-gray-800 font-sans">
+
+    <!-- HEADER -->
+    <header class="bg-amber-500 shadow-md sticky top-0 z-50">
+      <div class="max-w-6xl mx-auto px-4 py-3 flex flex-wrap justify-between items-center gap-3">
+        <!-- Logo -->
+        <a href="#inicio" class="text-2xl font-extrabold text-white tracking-tight">
+          🐾 Pet&amp;Style
+        </a>
+        <!-- Nav -->
+        <nav>
+          <ul class="flex flex-wrap gap-4 text-white font-medium text-sm sm:text-base">
+            <li><a href="#inicio" class="hover:text-amber-100 transition-colors">Início</a></li>
+            <li><a href="#produtos" class="hover:text-amber-100 transition-colors">Produtos</a></li>
+            <li><a href="#depoimentos" class="hover:text-amber-100 transition-colors">Depoimentos</a></li>
+            <li><a href="#contato" class="hover:text-amber-100 transition-colors">Contato</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <!-- HERO -->
+    <section id="inicio" class="bg-amber-50">
+      <div class="max-w-6xl mx-auto px-4 py-16 grid grid-cols-1 md:grid-cols-2 gap-10 items-center">
+        <!-- Texto -->
+        <div>
+          <h1 class="text-4xl sm:text-5xl font-extrabold text-amber-600 leading-tight mb-4">
+            Estilo e conforto para o seu melhor amigo
+          </h1>
+          <p class="text-gray-600 text-lg mb-8">
+            Descubra produtos exclusivos pensados para deixar o seu pet feliz, saudável e na moda. Qualidade que você vê, carinho que ele sente.
+          </p>
+          <a href="#produtos" class="inline-block bg-amber-500 hover:bg-amber-600 text-white font-bold py-3 px-8 rounded-full transition-colors shadow-md">
+            Ver Produtos
+          </a>
+        </div>
+        <!-- Imagem -->
+        <div class="flex justify-center">
+          <img
+            src="https://images.unsplash.com/photo-1587300003388-59208cc962cb?auto=format&fit=crop&w=600&q=80"
+            alt="Cachorro estiloso"
+            class="rounded-3xl shadow-xl w-full max-w-sm object-cover"
+          />
+        </div>
+      </div>
+    </section>
+
+    <!-- PRODUTOS -->
+    <section id="produtos" class="py-16 bg-white">
+      <div class="max-w-6xl mx-auto px-4">
+        <h2 class="text-3xl font-bold text-center text-amber-600 mb-2">Nossos Produtos</h2>
+        <p class="text-center text-gray-500 mb-10">Selecionados com amor para o seu pet</p>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+
+          <!-- Card 1 -->
+          <div class="bg-white border border-gray-100 rounded-2xl shadow-md hover:shadow-lg transition-shadow overflow-hidden flex flex-col">
+            <img
+              src="https://images.unsplash.com/photo-1601758228041-f3b2795255f1?auto=format&fit=crop&w=400&q=80"
+              alt="Caminha Luxo"
+              class="w-full h-48 object-cover"
+            />
+            <div class="p-4 flex flex-col flex-1">
+              <h3 class="font-bold text-lg text-gray-800 mb-1">Caminha Luxo</h3>
+              <p class="text-gray-500 text-sm flex-1">Cama macia e elegante para o descanso do seu pet com muito estilo.</p>
+              <div class="mt-4 flex items-center justify-between">
+                <span class="text-amber-500 font-extrabold text-xl">R$ 149,90</span>
+                <button class="bg-amber-500 hover:bg-amber-600 text-white text-sm font-semibold py-1.5 px-4 rounded-full transition-colors">
+                  Comprar
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 2 -->
+          <div class="bg-white border border-gray-100 rounded-2xl shadow-md hover:shadow-lg transition-shadow overflow-hidden flex flex-col">
+            <img
+              src="https://images.unsplash.com/photo-1583337130417-3346a1be7dee?auto=format&fit=crop&w=400&q=80"
+              alt="Coleira Fashion"
+              class="w-full h-48 object-cover"
+            />
+            <div class="p-4 flex flex-col flex-1">
+              <h3 class="font-bold text-lg text-gray-800 mb-1">Coleira Fashion</h3>
+              <p class="text-gray-500 text-sm flex-1">Coleira ajustável em couro vegano com fivela dourada. Sofisticação no passeio.</p>
+              <div class="mt-4 flex items-center justify-between">
+                <span class="text-amber-500 font-extrabold text-xl">R$ 59,90</span>
+                <button class="bg-amber-500 hover:bg-amber-600 text-white text-sm font-semibold py-1.5 px-4 rounded-full transition-colors">
+                  Comprar
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 3 -->
+          <div class="bg-white border border-gray-100 rounded-2xl shadow-md hover:shadow-lg transition-shadow overflow-hidden flex flex-col">
+            <img
+              src="https://images.unsplash.com/photo-1535930891776-0c2dfb7fda1a?auto=format&fit=crop&w=400&q=80"
+              alt="Brinquedo Pelúcia"
+              class="w-full h-48 object-cover"
+            />
+            <div class="p-4 flex flex-col flex-1">
+              <h3 class="font-bold text-lg text-gray-800 mb-1">Brinquedo Pelúcia</h3>
+              <p class="text-gray-500 text-sm flex-1">Pelúcia ultra macia no formato de osso. Diversão garantida nas brincadeiras.</p>
+              <div class="mt-4 flex items-center justify-between">
+                <span class="text-amber-500 font-extrabold text-xl">R$ 34,90</span>
+                <button class="bg-amber-500 hover:bg-amber-600 text-white text-sm font-semibold py-1.5 px-4 rounded-full transition-colors">
+                  Comprar
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 4 -->
+          <div class="bg-white border border-gray-100 rounded-2xl shadow-md hover:shadow-lg transition-shadow overflow-hidden flex flex-col">
+            <img
+              src="https://images.unsplash.com/photo-1548199973-03cce0bbc87b?auto=format&fit=crop&w=400&q=80"
+              alt="Roupinha Casual"
+              class="w-full h-48 object-cover"
+            />
+            <div class="p-4 flex flex-col flex-1">
+              <h3 class="font-bold text-lg text-gray-800 mb-1">Roupinha Casual</h3>
+              <p class="text-gray-500 text-sm flex-1">Camiseta estampada leve e confortável para o dia a dia do seu pet fashionista.</p>
+              <div class="mt-4 flex items-center justify-between">
+                <span class="text-amber-500 font-extrabold text-xl">R$ 79,90</span>
+                <button class="bg-amber-500 hover:bg-amber-600 text-white text-sm font-semibold py-1.5 px-4 rounded-full transition-colors">
+                  Comprar
+                </button>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- DEPOIMENTOS -->
+    <section id="depoimentos" class="py-16 bg-amber-50">
+      <div class="max-w-6xl mx-auto px-4">
+        <h2 class="text-3xl font-bold text-center text-amber-600 mb-2">O que dizem nossos clientes</h2>
+        <p class="text-center text-gray-500 mb-10">Amor de verdade não precisa de palavras — mas os nossos clientes adoram compartilhar!</p>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+
+          <!-- Depoimento 1 -->
+          <div class="bg-white rounded-2xl shadow-md p-6 flex flex-col gap-4 border border-amber-100">
+            <p class="text-gray-600 italic">
+              "A caminha Luxo foi a melhor compra que fiz para o meu Thor. Ele praticamente não sai de lá! A qualidade é incrível e chegou super rápido."
+            </p>
+            <div class="flex items-center gap-3 mt-auto">
+              <div class="w-10 h-10 rounded-full bg-amber-400 flex items-center justify-center text-white font-bold text-lg">A</div>
+              <div>
+                <p class="font-semibold text-gray-800">Ana Ribeiro</p>
+                <p class="text-xs text-gray-400">Tutora do Thor 🐕</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Depoimento 2 -->
+          <div class="bg-white rounded-2xl shadow-md p-6 flex flex-col gap-4 border border-amber-100">
+            <p class="text-gray-600 italic">
+              "Comprei a coleira Fashion para minha Mel e todo mundo para perguntar onde comprei. É chique, resistente e muito bem acabada. Recomendo demais!"
+            </p>
+            <div class="flex items-center gap-3 mt-auto">
+              <div class="w-10 h-10 rounded-full bg-orange-400 flex items-center justify-center text-white font-bold text-lg">C</div>
+              <div>
+                <p class="font-semibold text-gray-800">Carlos Mendes</p>
+                <p class="text-xs text-gray-400">Tutor da Mel 🐩</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Depoimento 3 -->
+          <div class="bg-white rounded-2xl shadow-md p-6 flex flex-col gap-4 border border-amber-100">
+            <p class="text-gray-600 italic">
+              "A roupinha casual ficou perfeita no meu Bolinha! O tecido é leve e ele usou o dia todo sem se incomodar. O atendimento da loja também foi excelente."
+            </p>
+            <div class="flex items-center gap-3 mt-auto">
+              <div class="w-10 h-10 rounded-full bg-yellow-400 flex items-center justify-center text-white font-bold text-lg">J</div>
+              <div>
+                <p class="font-semibold text-gray-800">Juliana Costa</p>
+                <p class="text-xs text-gray-400">Tutora do Bolinha 🐈</p>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTATO -->
+    <section id="contato" class="py-16 bg-white">
+      <div class="max-w-6xl mx-auto px-4">
+        <h2 class="text-3xl font-bold text-center text-amber-600 mb-2">Entre em Contato</h2>
+        <p class="text-center text-gray-500 mb-10">Ficou com alguma dúvida? Fale conosco!</p>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-10 items-start">
+
+          <!-- Informações -->
+          <div class="bg-amber-50 rounded-2xl p-8 border border-amber-100">
+            <h3 class="text-xl font-bold text-amber-600 mb-6">Informações</h3>
+            <ul class="space-y-4 text-gray-700">
+              <li class="flex items-center gap-3">
+                <span class="text-amber-500 text-xl">📧</span>
+                <span>contato@petstyle.com.br</span>
+              </li>
+              <li class="flex items-center gap-3">
+                <span class="text-amber-500 text-xl">📞</span>
+                <span>(11) 91234-5678</span>
+              </li>
+              <li class="flex items-center gap-3">
+                <span class="text-amber-500 text-xl">📍</span>
+                <span>Rua dos Pets, 42 — São Paulo, SP</span>
+              </li>
+              <li class="flex items-center gap-3">
+                <span class="text-amber-500 text-xl">🕐</span>
+                <span>Seg–Sex: 9h às 18h</span>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Formulario -->
+          <form class="flex flex-col gap-4">
+            <div>
+              <label for="nome" class="block text-sm font-medium text-gray-700 mb-1">Nome</label>
+              <input
+                type="text"
+                id="nome"
+                placeholder="Seu nome"
+                class="w-full border border-gray-300 rounded-xl px-4 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-amber-400 transition"
+              />
+            </div>
+            <div>
+              <label for="email" class="block text-sm font-medium text-gray-700 mb-1">E-mail</label>
+              <input
+                type="email"
+                id="email"
+                placeholder="seu@email.com"
+                class="w-full border border-gray-300 rounded-xl px-4 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-amber-400 transition"
+              />
+            </div>
+            <div>
+              <label for="mensagem" class="block text-sm font-medium text-gray-700 mb-1">Mensagem</label>
+              <textarea
+                id="mensagem"
+                rows="4"
+                placeholder="Escreva sua mensagem..."
+                class="w-full border border-gray-300 rounded-xl px-4 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-amber-400 transition resize-none"
+              ></textarea>
+            </div>
+            <button
+              type="submit"
+              class="bg-amber-500 hover:bg-amber-600 text-white font-bold py-3 px-8 rounded-full transition-colors shadow-md self-start"
+            >
+              Enviar Mensagem
+            </button>
+          </form>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-amber-500 text-white text-center py-5 text-sm">
+      <p>Site desenvolvido para estudos da EBAC pelo aluno Cauã Morais</p>
+    </footer>
+
+  </body>
+</html>
